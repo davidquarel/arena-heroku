@@ -168,7 +168,7 @@ When you create it, it will automatically be downloaded. The file may have a `.p
 
 The [**remote ssh extension**](https://code.visualstudio.com/docs/remote/ssh) is very useful for abstracting away some of the messy command-line based details of SSH. You should install this extension now.
 
-<img src="https://raw.githubusercontent.com/callummcdougall/computational-thread-art/master/example_images/misc/architecture-ssh.png" width="600">
+<img src="https://raw.githubusercontent.com/ARENA-education/ARENA_img/main/misc/architecture-ssh.png" width="600">
 
 At this point, the instructions differ between Windows and Linux/MacOS.
 
@@ -181,11 +181,11 @@ Move your downloaded SSH key into this folder. Then, set permissions on the SSH 
 * Right click on file, press "Properties", then go to the "Security" tab.
 * Click "Advanced", then "Disable inheritance" in the window that pops up.
 
-<img src="https://raw.githubusercontent.com/callummcdougall/computational-thread-art/master/example_images/misc/instruction1.png" width="500">
+<img src="https://raw.githubusercontent.com/ARENA-education/ARENA_img/main/misc/instruction1.png" width="500">
 
 * Choose the first option "Convert inherited permissions…"
 
-<img src="https://raw.githubusercontent.com/callummcdougall/computational-thread-art/master/example_images/misc/instruction2.png" width="500">
+<img src="https://raw.githubusercontent.com/ARENA-education/ARENA_img/main/misc/instruction2.png" width="500">
 
 * Go back to the "Security" tab, click "Edit" to change permissions, and remove every user except the owner.
     * You can check who the owner is by going back to "Security -> Advanced" and looking for the "Owner" field at the top of the window).
@@ -205,7 +205,7 @@ Enter your SSH key name. Choose a region (your choice here doesn't really matter
 
 Once you finish this process, you should see your GPU instance is running (and see information like the user & IP address which we'll need later):
 
-<img src="https://raw.githubusercontent.com/callummcdougall/computational-thread-art/master/example_images/misc/gpu_instance.png" width="700">
+<img src="https://raw.githubusercontent.com/ARENA-education/ARENA_img/main/misc/gpu_instance.png" width="700">
 
 #### Connect to your instance
 
@@ -250,7 +250,7 @@ Now add the public key (including `user@hostname`) to RunPod in Account → Sett
 
 The [**remote ssh extension**](https://code.visualstudio.com/docs/remote/ssh) is very useful for abstracting away some of the messy command-line based details of SSH. You should install this extension now.
 
-<img src="https://raw.githubusercontent.com/callummcdougall/computational-thread-art/master/example_images/misc/architecture-ssh.png" width="600">
+<img src="https://raw.githubusercontent.com/ARENA-education/ARENA_img/main/misc/architecture-ssh.png" width="600">
 
 At this point, the instructions differ between Windows and Linux/MacOS.
 
@@ -263,11 +263,11 @@ Move your downloaded SSH key into this folder. Then, set permissions on the SSH 
 * Right click on file, press "Properties", then go to the "Security" tab.
 * Click "Advanced", then "Disable inheritance" in the window that pops up.
 
-<img src="https://raw.githubusercontent.com/callummcdougall/computational-thread-art/master/example_images/misc/instruction1.png" width="500">
+<img src="https://raw.githubusercontent.com/ARENA-education/ARENA_img/main/misc/instruction1.png" width="500">
 
 * Choose the first option "Convert inherited permissions…"
 
-<img src="https://raw.githubusercontent.com/callummcdougall/computational-thread-art/master/example_images/misc/instruction2.png" width="500">
+<img src="https://raw.githubusercontent.com/ARENA-education/ARENA_img/main/misc/instruction2.png" width="500">
 
 * Go back to the "Security" tab, click "Edit" to change permissions, and remove every user except the owner.
     * You can check who the owner is by going back to "Security -> Advanced" and looking for the "Owner" field at the top of the window).
@@ -289,11 +289,11 @@ Click "Deploy" on your chosen machine. A new options menu will open. Do the foll
 
 Once you finish this process, you should see your GPU instance is running, when you navigate to "Pods" on the left hand sidebar:
 
-<img src="https://raw.githubusercontent.com/callummcdougall/computational-thread-art/master/example_images/misc/runpod-instructions.png" width="980">
+<img src="https://raw.githubusercontent.com/ARENA-education/ARENA_img/main/misc/runpod-instructions.png" width="980">
 
 Note, you can click on the purple dropdown button on the right, press "Connect", and then "TCP Port Mappings" to get more information about your instance, which we'll need for later. This should look something like:
 
-<img src="https://raw.githubusercontent.com/callummcdougall/computational-thread-art/master/example_images/misc/runpod-instructions-2.png" width="480">
+<img src="https://raw.githubusercontent.com/ARENA-education/ARENA_img/main/misc/runpod-instructions-2.png" width="480">
 
 #### Connect to your instance
 
@@ -338,7 +338,7 @@ Add an **SSH key**, by running the command `ssh-keygen -t ed25519` (in Windows P
 
 The [**remote ssh extension**](https://code.visualstudio.com/docs/remote/ssh) is very useful for abstracting away some of the messy command-line based details of SSH. You should install this extension now.
 
-<img src="https://raw.githubusercontent.com/callummcdougall/computational-thread-art/master/example_images/misc/architecture-ssh.png" width="600">
+<img src="https://raw.githubusercontent.com/ARENA-education/ARENA_img/main/misc/architecture-ssh.png" width="600">
 
 At this point, the instructions differ between Windows and Linux/MacOS.
 
@@ -351,11 +351,11 @@ Move your downloaded SSH key into this folder. Then, set permissions on the SSH 
 * Right click on file, press "Properties", then go to the "Security" tab.
 * Click "Advanced", then "Disable inheritance" in the window that pops up.
 
-<img src="https://raw.githubusercontent.com/callummcdougall/computational-thread-art/master/example_images/misc/instruction1.png" width="500">
+<img src="https://raw.githubusercontent.com/ARENA-education/ARENA_img/main/misc/instruction1.png" width="500">
 
 * Choose the first option "Convert inherited permissions…"
 
-<img src="https://raw.githubusercontent.com/callummcdougall/computational-thread-art/master/example_images/misc/instruction2.png" width="500">
+<img src="https://raw.githubusercontent.com/ARENA-education/ARENA_img/main/misc/instruction2.png" width="500">
 
 * Go back to the "Security" tab, click "Edit" to change permissions, and remove every user except the owner.
     * You can check who the owner is by going back to "Security -> Advanced" and looking for the "Owner" field at the top of the window).
@@ -371,7 +371,7 @@ Move your downloaded SSH key into this folder. Then, set permissions on the SSH 
 
 Navigate in the sidebar to "Account", and copy your ssh key into the "Change SSH Keys" text box. Click "SET SSH KEY".
 
-<img src="https://raw.githubusercontent.com/callummcdougall/computational-thread-art/master/example_images/misc/vastai_img/keys.png" width="600">
+<img src="https://raw.githubusercontent.com/ARENA-education/ARENA_img/main/misc/vastai_img/keys.png" width="600">
 
 Navigate in the sidebar to "Search". You'll see several options available to rent,
 and sliders to filter by GPU type, RAM, HDD space, etc.
@@ -386,11 +386,11 @@ Click "Rent" to spin up your machine.
 
 You can view the state of the machine under the "Instances" tab.
 
-<img src="https://raw.githubusercontent.com/callummcdougall/computational-thread-art/master/example_images/misc/vastai_img/node3.png" width="600">
+<img src="https://raw.githubusercontent.com/ARENA-education/ARENA_img/main/misc/vastai_img/node3.png" width="600">
 
 You can also get information about your instance by clicking the blue "Open SSH Interface" button - we'll need this information for later. You should see something like this:
 
-<img src="https://raw.githubusercontent.com/callummcdougall/computational-thread-art/master/example_images/misc/vastai_img/ip.png" width="600">
+<img src="https://raw.githubusercontent.com/ARENA-education/ARENA_img/main/misc/vastai_img/ip.png" width="600">
 
 #### Connect to your instance
 
